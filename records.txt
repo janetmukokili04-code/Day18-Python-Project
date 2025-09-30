@@ -1,0 +1,5 @@
+Alice,20,Computer Science
+Bob,21,Mechanical Engineering
+Clara,22,Information Technology
+David,19,Electrical Engineering
+Eva,23,Data Science
